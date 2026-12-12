@@ -1,0 +1,90 @@
+
+/* Global Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+}
+
+/* Main Counter Container */
+.counter {
+    width: 380px;
+    margin: 120px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Count Display */
+.count-display {
+    font-size: 65px;
+    font-weight: bold;
+    color: #667eea;
+    margin-bottom: 25px;
+}
+
+/* Common Button Styling */
+.counter button {
+    padding: 11px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Increase Button */
+.increase-btn {
+    background-color: #22c55e;
+}
+
+.increase-btn:hover {
+    background-color: #15803d;
+    transform: translateY(-3px);
+}
+
+/* Decrease Button */
+.decrease-btn {
+    background-color: #ef4444;
+}
+
+.decrease-btn:hover {
+    background-color: #b91c1c;
+    transform: translateY(-3px);
+}
+
+/* Reset Button */
+.reset-btn {
+    background-color: #64748b;
+}
+
+.reset-btn:hover {
+    background-color: #334155;
+    transform: translateY(-3px);
+}
+
+/* Messages */
+.message,
+.status-message {
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #64748b;
+}
+
+/* Success Message */
+.status-message {
+    color: #667eea;
+    font-weight: 600;
+}
